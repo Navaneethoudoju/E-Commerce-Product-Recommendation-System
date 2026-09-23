@@ -1,0 +1,59 @@
+{
+  "events": [
+    {
+      "customer_id": "C00001",
+      "product_id": "P00237",
+      "event_type": "view",
+      "ts": 1784270435852
+    },
+    {
+      "customer_id": "C00001",
+      "product_id": "P00237",
+      "event_type": "cart",
+      "ts": 1784270438440
+    },
+    {
+      "customer_id": "C00001",
+      "product_id": "P00237",
+      "event_type": "purchase",
+      "ts": 1784270444361
+    },
+    {
+      "customer_id": "C00001",
+      "product_id": "P00197",
+      "event_type": "cart",
+      "ts": 1784270474603
+    },
+    {
+      "customer_id": "C00001",
+      "product_id": "P00237",
+      "event_type": "view",
+      "ts": 1784270662748
+    },
+    {
+      "customer_id": "C00001",
+      "product_id": "P00237",
+      "event_type": "view",
+      "ts": 1784277524852
+    },
+    {
+      "customer_id": "C00001",
+      "product_id": "P00203",
+      "event_type": "cart",
+      "ts": 1785316460190
+    },
+    {
+      "customer_id": "C00001",
+      "product_id": "P00237",
+      "event_type": "cart",
+      "ts": 1785316464052
+    },
+    {
+      "customer_id": "C00001",
+      "product_id": "P00237",
+      "event_type": "view",
+      "ts": 1785316468445
+    }
+  ],
+  "new_products": []
+}

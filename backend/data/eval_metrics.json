@@ -1,0 +1,30 @@
+{
+  "popularity_baseline": {
+    "n_users_evaluated": 800,
+    "Precision@10": 0.0015000000000000002,
+    "Recall@10": 0.015,
+    "MAP@10": 0.0035238095238095237,
+    "NDCG@10": 0.006182008567516301
+  },
+  "collaborative_filtering": {
+    "n_users_evaluated": 800,
+    "Precision@10": 0.004875000000000001,
+    "Recall@10": 0.04875,
+    "MAP@10": 0.013920138888888886,
+    "NDCG@10": 0.02187967133100897
+  },
+  "hybrid (alpha=0.6)": {
+    "n_users_evaluated": 800,
+    "Precision@10": 0.01375,
+    "Recall@10": 0.1375,
+    "MAP@10": 0.04833978174603175,
+    "NDCG@10": 0.06900328065925243
+  },
+  "hybrid (alpha=0.3, content-heavy)": {
+    "n_users_evaluated": 800,
+    "Precision@10": 0.015375000000000002,
+    "Recall@10": 0.15375,
+    "MAP@10": 0.11149404761904762,
+    "NDCG@10": 0.12195971123862108
+  }
+}

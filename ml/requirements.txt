@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+scikit-learn
+implicit
+faker
+jupytext
+nbformat
+jupyter
+nbconvert
+ipykernel
